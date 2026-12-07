@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>InvisalignRx</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Mon, 07 Dec 2026 10:15:44 -0800</pubDate>
+            <sparkle:version>20261207.1014</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/sagehumphries/InvisalignRx-releases/releases/download/v1.0.0/InvisalignRx-1.0.0.zip" length="2124269" type="application/octet-stream" sparkle:edSignature="u4cNgzPrBCWb2InXvOd7UjGiPQ9897edv1YJSr5AnC/n9N8Rwd7daVggrAWtgrLgzB7c70Hi0mRIuIu+zWcqDQ=="/>
+        </item>
+    </channel>
+</rss>
